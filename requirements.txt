@@ -6,7 +6,7 @@ conda install gdal=3.4.1 -c conda-forge
 python-dotenv>=1.1.0
 
 # LangChain and MCP
-fastmcp==3.2.0
+fastmcp==3.4.17
 langchain==0.3.30
 langchain-core==0.3.85
 langchain-mcp-adapters==0.1.9
