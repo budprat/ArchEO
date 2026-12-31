@@ -41,7 +41,7 @@ imageio==2.37.0
 
 # API and HTTP
 requests==2.32.4
-urllib3==1.26.20
+urllib3==2.8.1
 openai==1.99.9
 huggingface-hub==0.34.4
 
