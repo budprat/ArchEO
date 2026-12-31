@@ -38,6 +38,7 @@
     },
     "eslint-plugin-react-hooks": {
       "zod": "4.6.6"
-    }
+    },
+    "js-yaml": "4.3.3"
   }
 }
